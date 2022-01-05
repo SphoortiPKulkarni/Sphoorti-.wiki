@@ -9,6 +9,4 @@
 * ***Calligraphy*** 🔤  
 * ***Photography*** 📸 
 * ***Listening Music*** 🎧 
-* ***Travelling*** 🌏 
-
-# **REFERENCE IMAGES FOR MY HOBBIES:**
+* ***Travelling***
